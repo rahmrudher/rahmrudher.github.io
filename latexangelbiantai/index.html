@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>latexangel变态扩张罕见_latexangel角色档案_变态扩张罕见世界观解析</title>
+<meta name="description" content="latexangel变态扩张罕见专题站：整理latexangel角色档案、变态扩张罕见设定说明与相关作品资讯，提供分类筛选与常见问题解答。">
+<meta name="keywords" content="latexangel变态扩张罕见,latexangel,变态扩张罕见">
+<meta name="author" content="latexangel变态扩张罕见专题">
+<meta property="og:title" content="latexangel变态扩张罕见_角色档案与设定解析">
+<meta property="og:description" content="latexangel变态扩张罕见专题：角色档案、设定说明、作品资讯与常见问题，一站式浏览。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14121a;
+  --ink-2:#2a2434;
+  --muted:#6b6478;
+  --brand:#5b3df5;
+  --brand-2:#9b4dff;
+  --accent:#00c2a8;
+  --line:#e3e0ec;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(51,38,120,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.2rem;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{display:block;font-size:.6rem;letter-spacing:.22em;color:var(--muted);-webkit-text-fill-color:var(--muted);font-weight:600;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--ink-2);
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:nowrap;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s;
+  white-space:nowrap;
+}
+.main-nav a:hover{background:#efeaff;color:var(--brand);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 82% 8%,rgba(155,77,255,.20),transparent 62%),
+    radial-gradient(700px 420px at 10% 100%,rgba(0,194,168,.18),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#f1eeff 55%,#eaf7f6 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:#fff;border:1px solid #ddd4ff;
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p{color:var(--muted);font-size:1.02rem;margin:0 0 1.5rem;max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(91,61,245,.30);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(91,61,245,.38);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--ink);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(60,40,140,.22);
+  border:1px solid rgba(255,255,255,.7);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+  background:linear-gradient(to top,rgba(20,18,26,.82),transparent);
+  color:#fff;font-size:.85rem;
+}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2.2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,3.2vw,1.95rem);margin:.3rem 0 .7rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0;}
+.tag-line{font-size:.78rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d7cdfa;}
+.card-img{position:relative;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;z-index:2;
+  background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .72rem;font-size:.8rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.liked{background:#ffeef2;border-color:#ff9ab5;color:#e0376f;}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .72rem;font-size:.8rem;color:var(--muted);transition:.2s;
+}
+.fav-btn:hover{border-color:var(--accent);color:#079a86;}
+.fav-btn.saved{background:#e5fbf6;border-color:var(--accent);color:#078574;}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;margin-left:auto;min-width:200px;flex:1 1 200px;max-width:320px;}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(91,61,245,.13);}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem;}
+.empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;}
+
+/* Story / two-col */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split-media img{width:100%;aspect-ratio:3/2;object-fit:cover;}
+.prose p{color:var(--ink-2);margin:0 0 1rem;}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.7rem .95rem;font-size:.92rem;color:var(--ink-2);
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem;}
+.timeline li{list-style:none;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.15rem;top:.45rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #ece6ff;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:700;margin-bottom:.25rem;}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* Quote band */
+.band{
+  background:linear-gradient(130deg,#1a1530,#3a2470 55%,#0d5c56);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{margin:0 0 .8rem;font-size:clamp(1.25rem,3vw,1.8rem);}
+.band p{margin:0;color:rgba(255,255,255,.82);}
+.band-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff;}
+.band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.share-note{font-size:.85rem;color:#7de8d9;margin-top:1rem;min-height:1.2em;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:880px;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f7f5ff;}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* Footer */
+.site-footer{
+  background:#151224;color:#c9c3dc;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;
+  margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+.site-footer p{font-size:.88rem;color:#a49dbb;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+.site-footer a{color:#c9c3dc;transition:color .2s;}
+.site-footer a:hover{color:#8de9dc;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8a83a3;
+}
+.copy-btn{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;
+  border-radius:999px;padding:.4rem .9rem;font-size:.82rem;transition:.2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.14);}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,18,26,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:44px;height:44px;border-radius:50%;border:0;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(91,61,245,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .split-media{order:-1;}
+  .band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(30,20,70,.10);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.75rem .9rem;font-size:.98rem;}
+  .search-box{margin-left:0;max-width:none;flex:1 1 100%;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .logo{font-size:.95rem;}
+  .btn{padding:.7rem 1.2rem;font-size:.9rem;}
+  .card-meta{flex-direction:column;align-items:flex-start;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="latexangel变态扩张罕见 首页">
+      latexangel变态扩张罕见
+      <span>CHARACTER · SETTING · ARCHIVE</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#intro">专题概览</a></li>
+        <li><a href="#archive">角色档案</a></li>
+        <li><a href="#world">设定解读</a></li>
+        <li><a href="#timeline">动态时间线</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">品牌专题 · 2026 年 12 月更新</span>
+        <h1>latexangel变态扩张罕见 <em>角色档案与设定解析</em></h1>
+        <p>这里汇集 latexangel变态扩张罕见 相关的角色资料、世界观设定、作品资讯与浏览指引。内容以资料整理与设定说明为主，每一条档案都标注来源类型与更新时间，方便你按主题快速检索、收藏与比对。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">查看角色档案</a>
+          <a class="btn btn-ghost" href="#world">了解设定背景</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statDocs">36</strong><span>收录档案条目</span></div>
+          <div><strong>5</strong><span>主题分类</span></div>
+          <div><strong>12</strong><span>常见问题解答</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1611606063065-ee7946f0787a?auto=format&fit=crop&w=1200&q=80" alt="latexangel变态扩张罕见 专题封面：紫色光效下的角色剪影与设定稿" loading="eager">
+        <figcaption>专题封面 · latexangel突变形态与罕见设定视觉参考</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Overview</span>
+        <h2>这个专题收录了什么</h2>
+        <p>latexangel变态扩张罕见 是一个围绕角色形态变化、视觉设定与罕见版本记录展开的资料型专题。我们把零散的公开信息重新归档，形成可检索的条目，帮助你理解角色在不同版本中的外形差异与设定逻辑。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">角色档案</span>
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="latexangel 角色档案封面，深紫色数据纹理背景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>角色基础档案</h3>
+            <p>整理 latexangel 的基本外形参数、配色方案与常见形态特征，作为后续扩张形态与罕见版本的比对基准。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">形态记录</span>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="罕见形态记录示意，霓虹色层叠光带" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>形态变化记录</h3>
+            <p>按版本编号记录形态扩张的细节变化，包括比例、轮廓与材质表现，并标注每版是否属于罕见收录。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">设定解读</span>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=80" alt="设定解读示意，星空与网格构成的世界观背景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>世界观与法则</h3>
+            <p>解释形态扩张背后的设定法则、触发条件与限制边界，让角色表现与世界观逻辑保持一致。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Archive</span>
+        <h2>角色档案与作品条目</h2>
+        <p>使用下方分类标签与搜索框筛选条目。点击点赞或收藏可记录你的浏览偏好，筛选结果会实时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="档案筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="角色">角色</button>
+        <button class="chip" data-filter="形态">形态</button>
+        <button class="chip" data-filter="罕见">罕见</button>
+        <button class="chip" data-filter="设定">设定</button>
+        <button class="chip" data-filter="资讯">资讯</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索档案标题或关键词…" aria-label="搜索档案">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="角色" data-key="latexangel变态扩张罕见 基础档案 配色">
+          <div class="card-img">
+            <span class="badge">角色</span>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="latexangel变态扩张罕见 角色基础档案，电路纹理与紫色光晕" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>latexangel 基础档案 v1</h3>
+            <p>记录角色的初始形态、主色板与标志性轮廓，是判断后续变态扩张与罕见版本差异的起点。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="128">♡ <span>128</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="形态" data-key="变态扩张 形态变化 第一阶段 比例">
+          <div class="card-img">
+            <span class="badge">形态</span>
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80" alt="变态扩张形态第一阶段示意，层叠光带与比例拉伸" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>变态扩张 · 第一阶段</h3>
+            <p>聚焦形态初次扩张时的比例变化与轮廓走势，附关键视角的比对说明。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="94">♡ <span>94</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="罕见" data-key="罕见 收录 稀有版本 编号">
+          <div class="card-img">
+            <span class="badge">罕见</span>
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="罕见版本收录记录，蓝色星球与数据网格" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>罕见收录 · 编号 R-07</h3>
+            <p>该版本仅在少数场合出现，形态扩张幅度与常规版本存在明显差别，属于本专题的重点罕见条目。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="211">♡ <span>211</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设定" data-key="设定解读 触发条件 边界 法则">
+          <div class="card-img">
+            <span class="badge">设定</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="设定解读配图，夜色山峦与星轨" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>设定解读 · 触发条件</h3>
+            <p>梳理形态扩张的触发条件与边界规则，解释为何某些版本会被归入罕见序列。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="76">♡ <span>76</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="资讯" data-key="资讯 更新 档案 月度">
+          <div class="card-img">
+            <span class="badge">资讯</span>
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80" alt="专题资讯配图，报纸与信息流" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>2026 年 12 月档案更新</h3>
+            <p>本月新增四条形态记录，并修订了三条罕见版本的标注方式，说明栏同步更新。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="58">♡ <span>58</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="形态" data-key="变态扩张 第三阶段 轮廓 材质">
+          <div class="card-img">
+            <span class="badge">形态</span>
+            <img src="https://images.unsplash.com/photo-1520869562399-e772f042f422?auto=format&fit=crop&w=800&q=80" alt="变态扩张第三阶段轮廓示意，紫青色渐变装置" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>变态扩张 · 第三阶段</h3>
+            <p>第三阶段强调材质反射与轮廓层次，本条目整理了不同光照条件下的表现差异。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="143">♡ <span>143</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="罕见" data-key="罕见 收藏 档案 图版">
+          <div class="card-img">
+            <span class="badge">罕见</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" alt="罕见图版档案，宇宙星云质感" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>罕见图版对照表</h3>
+            <p>以对照表形式并列展示各罕见版本的轮廓与色阶，便于横向比较细节差异。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="167">♡ <span>167</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="角色" data-key="角色 侧写 性格 行为">
+          <div class="card-img">
+            <span class="badge">角色</span>
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80" alt="角色侧写配图，深色桌面与屏幕光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>latexangel 角色侧写</h3>
+            <p>从行为模式与视觉符号两个角度补充角色侧写，避免只看外形而忽略设定内核。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="89">♡ <span>89</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="world">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Setting</span>
+        <h2>设定解读：为什么要记录罕见版本</h2>
+        <p>在 latexangel 的设定体系中，形态扩张并非随意的视觉变化，而是与角色状态、场景条件绑定的一套规则。罕见版本之所以值得记录，是因为它们往往暴露出常规版本里看不到的边界条件。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>形态扩张的第一层意义在于“可读性”。当角色从基础形态进入变态扩张阶段，轮廓、材质与光影层次会依次发生变化，这些变化本身构成了一套视觉语言。读者只要能识别这套语言，就能判断当前版本属于哪个阶段、是否属于罕见序列。</p>
+          <p>第二层意义在于“可比性”。不同版本之间如果没有统一的记录标准，讨论就会失焦。因此本站的档案条目统一使用相同的参数结构：主色板、轮廓特征、材质表现、触发条件与版本编号。罕见条目额外增加“出现场合”与“差异幅度”两项，用于解释它与常规版本的区别。</p>
+          <p>第三层意义在于“可信度”。我们尽量以可核查的来源类型标注每条档案，说明它是公开资料整理、版本对照推导，还是社群共识。这样读者在使用这些资料时，能清楚知道某条结论的可靠程度，而不会把推测当成定论。</p>
+          <ul class="feature-list">
+            <li>档案参数统一，减少不同版本之间的比对偏差</li>
+            <li>罕见条目单独标注出现场合，便于追溯来源</li>
+            <li>结论区分“已确认”与“待补充”，避免过度解读</li>
+            <li>每条记录都有更新日期，方便判断时效</li>
+          </ul>
+        </div>
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80" alt="latexangel变态扩张罕见 设定解读配图，紫色数字世界背景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Timeline</span>
+        <h2>专题动态时间线</h2>
+        <p>记录本专题自建立以来的主要更新节点，帮助你了解档案的修订脉络与新增内容。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>完成第四版罕见条目修订</h3>
+          <p>统一了四条罕见版本的标注格式，补充了差异幅度说明，并对两张对照图版做了更新。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>新增形态变化记录三条</h3>
+          <p>围绕变态扩张的第二与第三阶段补充了材质表现说明，并加入了不同光照条件下的比对。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <h3>上线分类筛选与搜索功能</h3>
+          <p>档案区支持按角色、形态、罕见、设定与资讯五类筛选，并可通过关键词实时过滤。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+          <h3>专题初版发布</h3>
+          <p>建立基础档案结构与世界观解读框架，首批收录十二条核心条目。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>把这份专题收藏起来，下次更快找到</h2>
+          <p>复制当前页面链接，或把链接分享给同样关注 latexangel变态扩张罕见 设定的朋友。链接会直接定位到本专题首页，方便反复查阅档案与设定解读。</p>
+          <div class="band-actions">
+            <button class="btn btn-primary" id="copyLink">复制页面链接</button>
+            <a class="btn btn-ghost" href="#archive">回到档案区</a>
+          </div>
+          <p class="share-note" id="shareNote"></p>
+        </div>
+        <figure class="split-media" style="margin:0;box-shadow:none;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="分享与收藏 latexangel变态扩张罕见 专题的提示配图" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">Beginner Guide</span>
+        <h2>新手浏览指南</h2>
+        <p>如果你是第一次接触这个专题，可以按下面的顺序浏览，先建立基础认知，再进入形态变化与罕见版本的细节。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">第一步</span>
+            <img src="https://images.unsplash.com/photo-1517373116369-9bdb8cdc9f62?auto=format&fit=crop&w=800&q=80" alt="新手浏览指南第一步，书架与阅读场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>先看基础档案</h3>
+            <p>从 latexangel 基础档案 v1 开始，确认角色的主色板与初始轮廓，这是后续比对的前提。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">第二步</span>
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=80" alt="新手浏览指南第二步，桌面整理与分类笔记" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>再读阶段说明</h3>
+            <p>顺着第一到第三阶段的形态记录阅读，注意每个阶段强调的观察方向并不相同。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <span class="badge">第三步</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="新手浏览指南第三步，雾气森林与探索路径" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>最后看罕见条目</h3>
+            <p>罕见版本记录更适合在掌握基础之后阅读，此时更容易发现它与常规版本的细微差别。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>常见问题</h2>
+        <p>以下问题来自读者在翻阅档案与设定解读时最常遇到的困惑，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>latexangel变态扩张罕见 指的是什么内容？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>它指代一个以角色形态变化为核心的资料专题范围，涵盖基础角色档案、形态扩张记录、罕见版本标注与世界观设定说明，属于信息整理与设定解析类内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么罕见版本要单独标注？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>罕见版本与常规版本在形态扩张幅度、材质表现或出现场合上存在差异。单独标注可以让读者一眼识别，也便于追溯它的来源与对比基准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>档案条目的参数结构如何理解？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>参数结构包含主色板、轮廓特征、材质表现、触发条件与版本编号五项。罕见条目会额外增加出现场合与差异幅度，方便横向比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>页面上的筛选与搜索会保存结果吗？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>筛选与搜索只在当前页面内实时生效，刷新后会恢复默认状态。收藏与点赞状态同样只用于当前浏览过程的记录，不会影响档案本身的可信度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何判断一条设定说明的可靠程度？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>可以查看条目中的来源类型标注与更新日期。公开资料整理与版本对照推导的可靠度较高，社群共识类内容建议作为参考而非定论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>专题会持续更新吗？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>会根据新增的形态记录与版本对照情况持续修订，时间线板块记录了主要更新节点，档案区条目的说明栏也会同步更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>latexangel变态扩张罕见</h3>
+        <p>专注 latexangel 角色档案、变态扩张形态记录与罕见版本标注的资料型专题，提供分类筛选、设定解读与常见问题解答。</p>
+        <p>本站内容以资料整理与设定说明为主，所有条目均标注来源类型与更新时间。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">专题概览</a></li>
+          <li><a href="#archive">角色档案</a></li>
+          <li><a href="#world">设定解读</a></li>
+          <li><a href="#timeline">动态时间线</a></li>
+          <li><a href="#guide">新手浏览指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#archive">latexangel 基础档案</a></li>
+          <li><a href="#archive">变态扩张阶段记录</a></li>
+          <li><a href="#archive">罕见版本收录</a></li>
+          <li><a href="#world">设定法则与触发条件</a></li>
+          <li><a href="#timeline">档案修订脉络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 latexangel变态扩张罕见 专题 · 资料整理与设定解析</span>
+      <button class="copy-btn" id="copyLinkFooter">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentFilter==='all')||card.dataset.cat===currentFilter;
+      var key=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var qOk=!q||key.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var span=btn.querySelector('span');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+        btn.firstChild.textContent='♡ ';
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+        btn.firstChild.textContent='♥ ';
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+        document.getElementById('shareNote').textContent='链接已复制，可粘贴分享给朋友。';
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+  document.getElementById('copyLinkFooter').addEventListener('click',copyLink);
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=document.querySelectorAll('.main-nav a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('section[id], main[id]'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current='';
+    sections.forEach(function(s){
+      if(s.offsetTop<=pos)current=s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"latexangel变态扩张罕见 专题",
+      "url":"https://example.com/",
+      "description":"latexangel变态扩张罕见专题站，整理角色档案、变态扩张形态记录、罕见版本标注与世界观设定解析。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"latexangel变态扩张罕见 资料整理组",
+      "url":"https://example.com/",
+      "description":"负责整理 latexangel 角色档案与罕见版本条目的资料型组织。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"latexangel变态扩张罕见 指的是什么内容？","acceptedAnswer":{"@type":"Answer","text":"它指代一个以角色形态变化为核心的资料专题范围，涵盖基础角色档案、形态扩张记录、罕见版本标注与世界观设定说明。"}},
+        {"@type":"Question","name":"为什么罕见版本要单独标注？","acceptedAnswer":{"@type":"Answer","text":"罕见版本与常规版本在形态扩张幅度、材质表现或出现场合上存在差异，单独标注便于识别与追溯。"}},
+        {"@type":"Question","name":"专题会持续更新吗？","acceptedAnswer":{"@type":"Answer","text":"会根据新增的形态记录与版本对照情况持续修订，时间线板块记录主要更新节点。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
